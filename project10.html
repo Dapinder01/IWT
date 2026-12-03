@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Student Portal</title>
+</head>
+<body>
+
+<header>
+    <h1 align="center" style="font-style: italic; color: red;">
+        CampusConnect Student Portal
+    </h1>
+
+    <nav aria-label="Main navigation">
+        <p align="center">
+            <a href="#overview">Student Overview</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#support">Support Ticket</a> |
+            <a href="#resources">Campus Resources</a>
+        </p>
+    </nav>
+</header>
+
+<hr>
+
+<main id="main-content">
+    <img src="C:\Users\DELL\Downloads\Colourful Curly-Haired Student Portrait.png" align="right" height="220"
+             alt="Student profile photograph"
+             >
+
+    <section id="overview">
+        <h2 style="color: red;">Student Overview &amp; Academic Progress</h2>
+
+        
+
+        <table border="1" cellpadding="5" cellspacing="0">
+            <caption><b>Student Information</b></caption>
+            <tr>
+                <th scope="row">Full Name</th>
+                <td>Dapinder Singh</td>
+            </tr>
+            <tr>
+                <th scope="row">Current Term</th>
+                <td>Tiger 2026 (Semester 4) batch(2026-2030_)</td>
+            </tr>
+            <tr>
+                <th scope="row">Cumulative GPA</th>
+                <td>3.78 / 4.00</td>
+            </tr>
+            <tr>
+                <th scope="row">Degree Progress</th>
+                <td>65% Completed (82 / 126 Credits) Good Grade</td>
+            </tr>
+            <tr>
+                <th scope="row">Academic Standing</th>
+                <td>Green list of Tiger batch (Successful batch)</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+        <h2 style="color: red;text-align: center;">Current Enrolled Courses &amp; Grades</h2>
+
+        <table border="1" cellpadding="5" cellspacing="0" width="100%">
+            <caption><b>Course Details</b></caption>
+            <thead>
+                <tr>
+                    <th scope="col">Code</th>
+                    <th scope="col">Course Title</th>
+                    <th scope="col">Credits</th>
+                    <th scope="col">Instructor</th>
+                    <th scope="col">Grade</th>
+                    <th scope="col">Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CS-301</td>
+                    <td>Advanced Data Structures</td>
+                    <td>4</td>
+                    <td>Dr. Dapinder Singh</td>
+                    <td>A-</td>
+                    <td><a href="#cs301-details"
+                       aria-label="View Advanced Data Structures details">View</a></td>
+                </tr>
+                <tr>
+                    <td>MATH-204</td>
+                    <td>Linear Algebra &amp; Matrices</td>
+                    <td>3</td>
+                    <td>Dr. Swati</td>
+                    <td>B+</td>
+                    <td><a href="#math204-details"
+                       aria-label="View Linear Algebra and Matrices details">View</a></td>
+                </tr>
+                <tr>
+                    <td>ENG-210</td>
+                    <td>Technical Professional Writing</td>
+                    <td>3</td>
+                    <td>Dr. Kamal Dhanda</td>
+                    <td>A</td>
+                    <td><a href="#eng210-details"
+                       aria-label="View Technical Professional Writing details">View</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+<hr>
+
+<table width="100%" cellpadding="8" cellspacing="0">
+    <tr>
+        <td width="65%" valign="top">
+            <section id="support">
+                <h2 style="color: red;">Need Help? Submit a Support Ticket</h2>
+
+                <form action="/submit-ticket" method="post">
+                    <fieldset>
+                        <legend><b>Create Student Support Ticket</b></legend>
+
+                        <p>
+                            <label for="ticket-category">Issue Category:</label><br>
+                            <select id="ticket-category" name="category" required>
+                                <option value="">Select Category</option>
+                                <option value="academic">Academic Advising</option>
+                                <option value="financial">Financial Aid / Billing</option>
+                                <option value="it">IT / Technical Support</option>
+                                <option value="housing">Campus Housing</option>
+                            </select>
+                        </p>
+
+                        <p>
+                            <label for="ticket-subject">Subject:</label><br>
+                            <input type="text" id="ticket-subject"
+                                   name="subject"
+                                   placeholder="Brief summary of your issue"
+                                   required>
+                        </p>
+
+                        <p>
+                            <label for="ticket-message">Description:</label><br>
+                            <textarea id="ticket-message" name="message"
+                                      rows="4" cols="35"
+                                      placeholder="Describe your issue here"
+                                      required></textarea>
+                        </p>
+
+                        <button type="submit">Submit Ticket</button>
+                        <button type="reset">Clear Form</button>
+                    </fieldset>
+                </form>
+            </section>
+        </td>
+
+        <td width="35%" valign="top">
+            <section id="resources">
+                <h2 style="color: red;">Quick Campus Resources</h2>
+
+                <fieldset>
+            
+<legend><b>Useful Links</b></legend>
+
+<ul>
+    <li>
+        <a href="#library">University Digital Library Portal</a>
+    </li>
+    <li>
+        <a href="#career">Career Services &amp; Student Job Board</a>
+    </li>
+    <li>
+        <a href="#courses">Online Courses &amp; Learning Resources</a>
+    </li>
+    <li>
+        <a href="#events">Campus Events &amp; Activities</a>
+    </li>
+    <li>
+        <a href="#placements">Placement &amp; Internship Support</a>
+    </li>
+    <li>
+        <a href="#student-help">Student Help &amp; Guidance</a>
+    </li>
+</ul>
+
+
+                </fieldset>
+            </section>
+        </td>
+    </tr>
+</table>
+
+<hr>
+</main>
+</body>
+</html>

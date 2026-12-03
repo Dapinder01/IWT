@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Student Registration Portal</title>
+</head>
+<body>
+
+    <h1 align="center" style="color: red;">COLLEGE STUDENT REGISTRATION PORTAL</h1>
+
+    <form>
+        <table border="1" width="100%" cellpadding="8" cellspacing="0">
+            <tr>
+                <th colspan="4">PART 1: PERSONAL INFORMATION</th>
+            </tr>
+            <tr>
+                <td><label>Full Name:</label></td>
+                <td><input type="text" name="fullname" placeholder="Enter full name" required></td>
+                <td><label>Father's Name:</label></td>
+                <td><input type="text" name="fathername" placeholder="Enter father's name"></td>
+            </tr>
+            <tr>
+                <td><label>Mother's Name:</label></td>
+                <td><input type="text" name="mothername" placeholder="Enter mother's name"></td>
+                <td><label>Date of Birth:</label></td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td><label>Gender:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+                <td><label>Blood Group:</label></td>
+                <td>
+                    <select name="bloodgroup">
+                        <option>Select Group</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Email Address:</label></td>
+                <td><input type="email" name="email" placeholder="Enter email"></td>
+                <td><label>Mobile Number:</label></td>
+                <td><input type="tel" name="mobile" placeholder="Enter mobile number"></td>
+            </tr>
+            <tr>
+                <td><label>Create Password:</label></td>
+                <td><input type="password" name="password" placeholder="Create password"></td>
+                <td><label>Confirm Password:</label></td>
+                <td><input type="password" name="confirm" placeholder="Confirm password"></td>
+            </tr>
+            <tr>
+                <td><label>City:</label></td>
+                <td><input type="text" name="city" placeholder="Enter city"></td>
+                <td><label>State:</label></td>
+                <td>
+                    <select name="state">
+                        <option>Select State</option>
+                        <option>Punjab</option>
+                        <option>Haryana</option>
+                        <option>Himachal Pradesh</option>
+                        <option>Delhi</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Rajasthan</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>PIN Code:</label></td>
+                <td><input type="text" name="pincode" maxlength="6" placeholder="6-digit PIN"></td>
+                <td><label>Nationality:</label></td>
+                <td><input type="text" name="nationality" value="Indian"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellpadding="8" cellspacing="0">
+            <tr>
+                <th colspan="4">PART 2: ACADEMIC AND ADMISSION INFORMATION</th>
+            </tr>
+            <tr>
+                <td><label>Registration Number:</label></td>
+                <td><input type="text" name="regno" placeholder="Enter registration number"></td>
+                <td><label>Previous Qualification:</label></td>
+                <td>
+                    <select name="qualification">
+                        <option>Select Qualification</option>
+                        <option>Class 10</option>
+                        <option>Class 12</option>
+                        <option>Diploma</option>
+                        <option>Graduation</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>School Name:</label></td>
+                <td><input type="text" name="school" placeholder="Previous school"></td>
+                <td><label>Board:</label></td>
+                <td>
+                    <select name="board">
+                        <option>Select Board</option>
+                        <option>CBSE</option>
+                        <option>ICSE</option>
+                        <option>PSEB</option>
+                        <option>Haryana Board</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>12th Percentage:</label></td>
+                <td><input type="number" name="percentage" min="0" max="100" placeholder="Percentage"></td>
+                <td><label>Passing Year:</label></td>
+                <td><input type="number" name="year" min="2000" max="2035" placeholder="Year"></td>
+            </tr>
+            <tr>
+                <td><label>Choose Course:</label></td>
+                <td>
+                    <select name="course">
+                        <option>Select Course</option>
+                        <option>B.Tech CSE</option>
+                        <option>B.Tech AI and ML</option>
+                        <option>BBA</option>
+                        <option>BCA</option>
+                        <option>B.Com</option>
+                    </select>
+                </td>
+                <td><label>Semester:</label></td>
+                <td>
+                    <select name="semester">
+                        <option>Select Semester</option>
+                        <option>1st Semester</option>
+                        <option>2nd Semester</option>
+                        <option>3rd Semester</option>
+                        <option>4th Semester</option>
+                        <option>5th Semester</option>
+                        <option>6th Semester</option>
+                        <option>7th Semester</option>
+                        <option>8th Semester</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Admission Type:</label></td>
+                <td>
+                    <input type="radio" name="admission" value="Regular"> Regular
+                    <input type="radio" name="admission" value="Lateral"> Lateral Entry
+                </td>
+                <td><label>Study Mode:</label></td>
+                <td>
+                    <select name="mode">
+                        <option>Select Mode</option>
+                        <option>Regular</option>
+                        <option>Distance Learning</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Interested Subjects:</label></td>
+                <td colspan="3">
+                    <input type="checkbox" name="subject" value="Programming"> Programming
+                    <input type="checkbox" name="subject" value="Mathematics"> Mathematics
+                    <input type="checkbox" name="subject" value="AI"> Artificial Intelligence
+                    <input type="checkbox" name="subject" value="Web Development"> Web Development
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <h3 align="center">Important Information for Students</h3>
+
+        <table border="1" width="100%" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Admission Guidelines</th>
+                <th>Student Responsibilities</th>
+                <th>College Facilities</th>
+            </tr>
+            <tr>
+                <td>
+                    Enter correct personal and academic details.
+                    Check all information before submitting the form.
+                    Keep your registration number safe.
+                </td>
+                <td>
+                    Attend classes regularly, maintain at least 75%
+                    attendance where required, submit projects on time
+                    and follow college rules.
+                </td>
+                <td>
+                    Students can use the library, computer labs,
+                    sports facilities, transport and hostel services
+                    according to college policies.
+                </td>
+            </tr>
+        </table>
+
+        <br>
+        <hr>
+
+        <!-- Corrected button alignment -->
+        <table width="100%" cellpadding="8" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <button type="submit">Submit Registration</button>
+                    &nbsp;&nbsp;
+                    <button type="reset">Clear Form</button>
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+  
+
+</body>
+</html>
+```
