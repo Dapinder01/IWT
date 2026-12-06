@@ -1,0 +1,739 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Mini Project</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f3efff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(120deg, #48317d, #8064c5);
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #eee7ff;
+            font-size: 17px;
+        }
+
+        nav {
+            background-color: #302052;
+            text-align: center;
+            padding: 14px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #e6bfff;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1050px;
+            margin: 30px auto;
+        }
+
+        .intro {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .intro h2 {
+            color: #6246a5;
+        }
+
+        .intro p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .card {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+            border-left: 5px solid #8065c5;
+            box-shadow: 0 3px 10px rgba(50, 30, 90, 0.08);
+        }
+
+        h2 {
+            color: #6246a5;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #48317d;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .highlight {
+            color: #d16b35;
+            font-weight: bold;
+        }
+
+        .topics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .topic {
+            background-color: #eee8ff;
+            padding: 15px;
+            border-radius: 8px;
+            flex: 1 1 200px;
+        }
+
+        .topic h3 {
+            margin-top: 0;
+        }
+
+        button {
+            background-color: #6246a5;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #453078;
+        }
+
+        .quote {
+            background-color: #eee8ff;
+            padding: 18px;
+            border-radius: 8px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .example-box {
+            background-color: #eee8ff;
+            padding: 20px;
+            margin: 15px 0;
+            border: 3px solid #8065c5;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .unit-box {
+            background-color: #f8f5ff;
+            padding: 15px;
+            border: 1px solid #c9b8ed;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+
+        .project-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .project-item {
+            background-color: #eee8ff;
+            padding: 18px;
+            border-radius: 8px;
+            flex: 1 1 220px;
+        }
+
+        .contact {
+            background-color: #eee8ff;
+            padding: 22px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .feature {
+            background-color: #f8f5ff;
+            border: 1px solid #c9b8ed;
+            padding: 18px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .code-example {
+            background-color: #302052;
+            color: white;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: monospace;
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #30234d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        footer p {
+            color: #eee;
+            margin: 5px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+
+    <link rel="stylesheet" href="project 11.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My CSS Project</h1>
+        <p>Learning HTML and CSS Through Practical Examples</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#introduction">Introduction</a>
+        <a href="#types">Types of CSS</a>
+        <a href="#topics">Topics</a>
+        <a href="#boxmodel">Box Model</a>
+        <a href="#flexbox">Flexbox</a>
+        <a href="#projects">Examples</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="intro" id="home">
+            <h2>My First Web Design Project</h2>
+
+            <p>
+                Welcome to my webpage! This project is created to understand
+                the basic concepts of HTML and CSS. It demonstrates how simple
+                styling techniques can make an ordinary webpage more attractive,
+                organized and easy to read.
+            </p>
+
+            <p style="color: #d16b35; font-weight: bold;">
+                This sentence is designed using Inline CSS.
+            </p>
+
+            <button onclick="alert('Thank you for visiting my project!')">
+                Explore My Project
+            </button>
+        </section>
+
+        <section class="card" id="introduction">
+            <h2>Introduction to CSS</h2>
+
+            <p>
+                CSS stands for
+                <span class="highlight">Cascading Style Sheets</span>.
+                It is a styling language used to design HTML webpages.
+                CSS controls colors, fonts, backgrounds, spacing, borders
+                and the overall appearance of a website.
+            </p>
+
+            <p>
+                HTML creates the structure of a webpage, while CSS makes
+                that structure beautiful and presentable.
+            </p>
+
+            <p>
+                CSS helps developers maintain a consistent design across
+                multiple webpages and makes websites easier to maintain.
+            </p>
+
+            <p>
+                It also allows developers to create layouts, animations
+                and interactive visual effects for better user experience.
+            </p>
+        </section>
+
+        <section class="card" id="types">
+            <h2>Three Types of CSS</h2>
+
+            <div class="topics">
+
+                <div class="topic">
+                    <h3>1. Inline CSS</h3>
+                    <p>
+                        Inline CSS is written directly inside an HTML element
+                        using the style attribute.
+                    </p>
+                    <p style="color: #d16b35; font-weight: bold;">
+                        This is an example of inline CSS.
+                    </p>
+                </div>
+
+                <div class="topic">
+                    <h3>2. Internal CSS</h3>
+                    <p>
+                        Internal CSS is written inside the style tag in the
+                        head section of an HTML document.
+                    </p>
+                    <p>This card is styled using internal CSS.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>3. External CSS</h3>
+                    <p>
+                        External CSS is written in a separate file with
+                        a .css extension and connected using the link tag.
+                    </p>
+                    <p>This project also uses an external CSS file.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card" id="topics">
+            <h2>CSS Selectors</h2>
+
+            <p>
+                Selectors are used to select HTML elements and apply
+                different styles to them.
+            </p>
+
+            <ul>
+                <li><b>Element Selector:</b> Selects elements using their tag name.</li>
+                <li><b>Class Selector:</b> Selects elements using a class name.</li>
+                <li><b>ID Selector:</b> Selects one element using its unique ID.</li>
+                <li><b>Universal Selector:</b> Selects all HTML elements.</li>
+                <li><b>Group Selector:</b> Applies the same style to multiple elements.</li>
+                <li><b>Descendant Selector:</b> Selects elements inside another element.</li>
+            </ul>
+
+            <p class="highlight">
+                This sentence demonstrates the use of a class selector.
+            </p>
+
+            <p style="background-color: #eee8ff; padding: 10px;">
+                This paragraph demonstrates inline background styling.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Colors, Units and Typography</h2>
+
+            <p style="color: #6246a5;">
+                This text demonstrates color styling.
+            </p>
+
+            <p style="font-size: 21px;">
+                This text uses a font size of 21 pixels.
+            </p>
+
+            <p style="font-family: Georgia, serif;">
+                This text demonstrates a different font family.
+            </p>
+
+            <p style="text-align: center;">
+                This text is center aligned.
+            </p>
+
+            <p style="text-decoration: underline;">
+                This text is underlined.
+            </p>
+
+            <p style="letter-spacing: 2px;">
+                This text demonstrates letter spacing.
+            </p>
+
+            <p style="word-spacing: 8px;">
+                This text demonstrates word spacing.
+            </p>
+
+            <div class="unit-box">
+                <h3>Common CSS Measurement Units</h3>
+
+                <ul>
+                    <li><b>px:</b> Fixed pixel measurement.</li>
+                    <li><b>%:</b> Relative to the size of the parent element.</li>
+                    <li><b>em:</b> Relative to the font size of the parent.</li>
+                    <li><b>rem:</b> Relative to the root font size.</li>
+                    <li><b>vh:</b> Relative to the viewport height.</li>
+                    <li><b>vw:</b> Relative to the viewport width.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card" id="boxmodel">
+            <h2>CSS Box Model</h2>
+
+            <p>
+                Every HTML element is treated as a rectangular box.
+                The CSS Box Model contains four important parts.
+            </p>
+
+            <ul>
+                <li><b>Content:</b> Actual text, image or other information.</li>
+                <li><b>Padding:</b> Space between content and border.</li>
+                <li><b>Border:</b> The line around the element.</li>
+                <li><b>Margin:</b> Space outside the border.</li>
+            </ul>
+
+            <div class="example-box">
+                <h3>Example of CSS Box Model</h3>
+                <p>
+                    This box demonstrates background color, padding,
+                    margin, border and border radius.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Backgrounds and Borders</h2>
+
+            <p>
+                CSS provides different properties to change the background
+                and border of HTML elements.
+            </p>
+
+            <div class="unit-box">
+                <p style="background-color: #e6dcff; padding: 12px;">
+                    Example of background-color property.
+                </p>
+
+                <p style="border: 2px solid #6246a5; padding: 12px;">
+                    Example of border property.
+                </p>
+
+                <p style="border: 2px dashed #d16b35; padding: 12px;">
+                    Example of dashed border.
+                </p>
+
+                <p style="background-color: #eee8ff; border-radius: 15px; padding: 12px;">
+                    Example of rounded corners using border-radius.
+                </p>
+            </div>
+        </section>
+
+        <section class="card" id="flexbox">
+            <h2>Introduction to CSS Flexbox</h2>
+
+            <p>
+                Flexbox is a CSS layout system used to arrange items
+                in rows or columns. It helps create flexible and
+                organized webpage layouts.
+            </p>
+
+            <div class="topics">
+                <div class="topic">
+                    <h3>Display Flex</h3>
+                    <p>
+                        The display: flex property arranges child elements
+                        in a flexible layout.
+                    </p>
+                </div>
+
+                <div class="topic">
+                    <h3>Justify Content</h3>
+                    <p>
+                        It controls the horizontal arrangement of items
+                        along the main axis.
+                    </p>
+                </div>
+
+                <div class="topic">
+                    <h3>Align Items</h3>
+                    <p>
+                        It controls how items are aligned along the
+                        cross axis.
+                    </p>
+                </div>
+            </div>
+
+            <h3>Simple Flexbox Example</h3>
+
+            <div class="topics">
+                <div class="example-box">Item 1</div>
+                <div class="example-box">Item 2</div>
+                <div class="example-box">Item 3</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>CSS Pseudo-Classes</h2>
+
+            <p>
+                Pseudo-classes are used to define a special state
+                of an HTML element. For example, a button can change
+                its color when the mouse moves over it.
+            </p>
+
+            <div class="feature">
+                <h3>:hover</h3>
+                <p>Changes the appearance when the mouse moves over an element.</p>
+            </div>
+
+            <div class="feature">
+                <h3>:first-child</h3>
+                <p>Selects the first child element inside a parent.</p>
+            </div>
+
+            <div class="feature">
+                <h3>:focus</h3>
+                <p>Applies styling when an input field is selected.</p>
+            </div>
+
+            <p>
+                Move your mouse over the button below to see a hover effect.
+            </p>
+
+            <button>Hover Over Me</button>
+        </section>
+
+        <section class="card">
+            <h2>CSS Transitions and Effects</h2>
+
+            <p>
+                Transitions make changes in CSS properties happen smoothly.
+                They are commonly used for buttons, cards and navigation links.
+            </p>
+
+            <ul>
+                <li><b>Transition:</b> Makes property changes smooth.</li>
+                <li><b>Transform:</b> Moves, rotates or scales an element.</li>
+                <li><b>Hover:</b> Applies an effect when the pointer is over an element.</li>
+            </ul>
+
+            <div class="project-list">
+                <div class="project-item">
+                    <h3>Hover Effect</h3>
+                    <p>Move the mouse over this card to see the effect.</p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Card Animation</h3>
+                    <p>This card moves slightly when selected with the pointer.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Responsive Web Design</h2>
+
+            <p>
+                Responsive web design allows a webpage to adjust its
+                layout according to different screen sizes. A responsive
+                website works properly on computers, tablets and mobile phones.
+            </p>
+
+            <div class="unit-box">
+                <h3>Benefits of Responsive Design</h3>
+
+                <ul>
+                    <li>Better experience on mobile devices.</li>
+                    <li>Content adjusts according to screen size.</li>
+                    <li>Images and sections fit smaller screens.</li>
+                    <li>Users can easily access information on different devices.</li>
+                </ul>
+            </div>
+
+            <p>
+                The media query used in this project changes the heading
+                size, navigation spacing and container width on smaller screens.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Simple HTML and CSS Code Example</h2>
+
+            <p>
+                Below is a small example showing how HTML and CSS
+                work together to create a styled heading.
+            </p>
+
+            <div class="code-example">
+                &lt;h2&gt;Hello Students!&lt;/h2&gt;<br>
+                &lt;p&gt;Welcome to my webpage.&lt;/p&gt;<br><br>
+                h2 {<br>
+                &nbsp;&nbsp;color: purple;<br>
+                &nbsp;&nbsp;text-align: center;<br>
+                }<br><br>
+                p {<br>
+                &nbsp;&nbsp;font-size: 18px;<br>
+                &nbsp;&nbsp;color: black;<br>
+                }
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Importance of CSS in Web Design</h2>
+
+            <p>
+                CSS plays an important role in modern web development.
+                It helps developers create attractive and user-friendly
+                websites. It also makes webpages responsive so they can
+                work on mobile phones, tablets and computers.
+            </p>
+
+            <div class="quote">
+                "Good design makes a website simple, clear and easy to use."
+            </div>
+
+            <h3>Advantages of CSS</h3>
+
+            <ul>
+                <li>Improves the appearance of websites.</li>
+                <li>Saves time by reusing styles.</li>
+                <li>Makes webpages easier to maintain.</li>
+                <li>Helps create responsive website layouts.</li>
+                <li>Provides different colors, fonts and design options.</li>
+                <li>Allows developers to add transitions and animations.</li>
+            </ul>
+        </section>
+
+        <section class="card" id="projects">
+            <h2>Practical CSS Examples</h2>
+
+            <p>
+                CSS can be used to create different types of website
+                sections. Here are some simple examples.
+            </p>
+
+            <div class="project-list">
+
+                <div class="project-item">
+                    <h3>Student Website</h3>
+                    <p>
+                        A simple webpage to display student information,
+                        courses and academic details.
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Shopping Website</h3>
+                    <p>
+                        A product webpage with cards, prices, images
+                        and buttons.
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>College Website</h3>
+                    <p>
+                        A webpage to display college information,
+                        facilities and activities.
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A website to display personal details,
+                        skills and completed projects.
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Food Website</h3>
+                    <p>
+                        A webpage to display food items, menus
+                        and restaurant information.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card" id="about">
+            <h2>About This Project</h2>
+
+            <p>
+                This mini project is prepared as part of my first-year
+                engineering learning. The main purpose is to understand
+                the relationship between HTML and CSS.
+            </p>
+
+            <h3>What I Learned</h3>
+
+            <ul>
+                <li>Creating a webpage using HTML5.</li>
+                <li>Applying inline, internal and external CSS.</li>
+                <li>Using different CSS selectors.</li>
+                <li>Working with colors, fonts and measurement units.</li>
+                <li>Adding borders, margins, padding and backgrounds.</li>
+                <li>Understanding the CSS Box Model.</li>
+                <li>Using Flexbox for arranging webpage elements.</li>
+                <li>Using hover effects and transitions.</li>
+                <li>Making a simple responsive webpage.</li>
+            </ul>
+        </section>
+
+        <section class="contact">
+            <h2>Project Information</h2>
+
+            <p>
+                This project demonstrates basic HTML5 and CSS3 concepts
+                through practical examples.
+            </p>
+
+            <p><b>Project Name:</b> CSS Styling Mini Project</p>
+            <p><b>Technologies:</b> HTML5 and CSS3</p>
+            <p><b>Project Level:</b> First Year Engineering</p>
+
+            <button onclick="alert('Thank you for exploring my CSS project!')">
+                Thank You
+            </button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p><b>Created by Dapinder Singh</b></p>
+        <p>First Year B.E. CSE Mini Project</p>
+        <p>HTML5 and CSS3 | Learning Through Practice</p>
+    </footer>
+
+</body>
+</html>
+
+
