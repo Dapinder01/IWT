@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Events Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f4f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #304b70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #45658c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        .welcome {
+            background-color: #dce8f5;
+            padding: 35px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .welcome h2 {
+            color: #304b70;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            line-height: 1.6;
+        }
+
+        .events {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #304b70;
+            margin-top: 12px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        button {
+            background-color: #45658c;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #263b5e;
+        }
+
+        .about {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 35px;
+            line-height: 1.7;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+
+        .about h2 {
+            color: #304b70;
+            margin-bottom: 12px;
+        }
+
+        .about p {
+            margin-bottom: 12px;
+        }
+
+        .tips {
+            background-color: #dce8f5;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            line-height: 1.8;
+        }
+
+        .tips h2 {
+            color: #304b70;
+            margin-bottom: 10px;
+        }
+
+        .tips ul {
+            padding-left: 25px;
+        }
+
+        .tips li {
+            margin-bottom: 7px;
+        }
+
+        .event-info {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .info-box {
+            background-color: white;
+            padding: 20px;
+            width: 220px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+
+        .info-box h3 {
+            color: #304b70;
+            margin-bottom: 10px;
+        }
+
+        .schedule {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            line-height: 1.8;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+
+        .schedule h2 {
+            color: #304b70;
+            margin-bottom: 12px;
+        }
+
+        .schedule ul {
+            padding-left: 25px;
+        }
+
+        .contact-details {
+            background-color: #dce8f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #304b70;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 92%;
+            }
+
+            .card {
+                width: 45%;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+        }
+
+        @media (max-width: 550px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+                font-size: 14px;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .welcome {
+                padding: 22px;
+            }
+
+            .info-box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Events</h1>
+        <p>Learn, Participate and Celebrate Together</p>
+        <p>Making College Life More Exciting and Memorable</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#tips">Performance</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="container" id="home">
+
+        <div class="welcome">
+            <h2>Welcome to Our College Events</h2>
+
+            <p>
+                College life is not only about studies. It is also about
+                learning new things, meeting people and enjoying different
+                activities. Our college organizes various technical,
+                cultural and educational events throughout the year.
+                Explore our upcoming college events and participate
+                with your friends to make unforgettable memories.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="container" id="events">
+
+        <h2 style="text-align:center; color:#304b70;">
+            Our College Events
+        </h2>
+
+        <div class="events">
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=70"
+                    alt="College technical event"
+                    loading="lazy">
+
+                <h3>Technical Fest</h3>
+
+                <p>
+                    Participate in coding competitions, project exhibitions
+                    and technology activities. Students can display their
+                    innovative ideas and learn about new technologies.
+                </p>
+
+                <button onclick="alert('Technical Fest selected!')">
+                    Know More
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=70"
+                    alt="College music festival"
+                    loading="lazy">
+
+                <h3>Annual Fest</h3>
+
+                <p>
+                    Enjoy music, dance, performances and exciting
+                    activities with your friends. It provides a chance
+                    for students to show their creativity and talent.
+                </p>
+
+                <button onclick="alert('Annual Fest selected!')">
+                    Know More
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=500&q=70"
+                    alt="Students attending a seminar"
+                    loading="lazy">
+
+                <h3>Seminar</h3>
+
+                <p>
+                    Attend educational seminars and learn from
+                    experienced speakers. These sessions help students
+                    gain knowledge and understand industry trends.
+                </p>
+
+                <button onclick="alert('Seminar selected!')">
+                    Know More
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=500&q=70"
+                    alt="Students enjoying together"
+                    loading="lazy">
+
+                <h3>Freshers Party</h3>
+
+                <p>
+                    Welcome new students and enjoy an exciting
+                    day full of fun and memories. It helps students
+                    interact with classmates and make new friends.
+                </p>
+
+                <button onclick="alert('Freshers Party selected!')">
+                    Know More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <h2 style="text-align:center; color:#304b70;">
+            Why Participate in College Events?
+        </h2>
+
+        <div class="event-info">
+
+            <div class="info-box">
+                <h3>Teamwork</h3>
+                <p>Learn to work with others and complete activities together.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Creativity</h3>
+                <p>Share new ideas and explore your creative abilities.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Confidence</h3>
+                <p>Improve communication and presentation skills.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Learning</h3>
+                <p>Gain practical knowledge outside the classroom.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container" id="about">
+
+        <div class="about">
+
+            <h2>About Our College Events</h2>
+
+            <p>
+                Our college organizes different events throughout the
+                academic year to provide students with opportunities
+                beyond classroom learning. These activities help students
+                improve their communication, teamwork and creative skills.
+            </p>
+
+            <p>
+                Technical competitions, cultural programs, seminars,
+                sports activities and annual celebrations make college
+                life interesting and enjoyable. Every student gets a
+                chance to participate, learn and show their talent.
+            </p>
+
+            <p>
+                Our main objective is to create an environment where
+                students can develop their interests, build friendships
+                and gain valuable experiences. These events also help
+                students discover their strengths and learn new skills.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="container" id="schedule">
+
+        <div class="schedule">
+
+            <h2>College Event Schedule</h2>
+
+            <p>
+                Some examples of activities that can be organized
+                during the college academic year are listed below.
+            </p>
+
+            <ul>
+                <li><strong>Monday:</strong> Technical workshops and coding practice.</li>
+                <li><strong>Tuesday:</strong> Group discussions and educational seminars.</li>
+                <li><strong>Wednesday:</strong> Sports and outdoor activities.</li>
+                <li><strong>Thursday:</strong> Project exhibitions and competitions.</li>
+                <li><strong>Friday:</strong> Cultural activities and music programs.</li>
+                <li><strong>Saturday:</strong> Student clubs and creative activities.</li>
+            </ul>
+
+            <p>
+                The schedule is for demonstration purposes and
+                actual event dates may be announced by the college.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="container" id="tips">
+
+        <div class="tips">
+
+            <h2>Website Performance and Optimization</h2>
+
+            <p>
+                This webpage uses different techniques to improve
+                loading speed, accessibility and browser compatibility.
+                A well-maintained website helps visitors find
+                information easily.
+            </p>
+
+            <ul>
+                <li>Compressed images using optimized image URLs.</li>
+                <li>Lazy loading is used for event images.</li>
+                <li>CSS is written inside one style section.</li>
+                <li>Media queries make the webpage responsive.</li>
+                <li>Flexible layouts help prevent alignment issues.</li>
+                <li>Alt text is added to images for accessibility.</li>
+                <li>Navigation links connect different webpage sections.</li>
+                <li>Hover effects improve the appearance of event cards.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="container" id="contact">
+
+        <div class="about">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                For information about college events, student
+                participation and upcoming activities, contact
+                the college event coordination team.
+            </p>
+
+            <div class="contact-details">
+                <p><strong>Email:</strong> events@abccollege.com</p>
+                <p><strong>Phone:</strong> 9876543210</p>
+                <p><strong>Address:</strong> College Road, India</p>
+                <p><strong>Office Hours:</strong> Monday to Saturday</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>ABC College Events | HTML5 and CSS3 Project</p>
+        <p>Learning, Creativity and Student Participation</p>
+        <p>Created by Dapinder singh</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,635 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product and Service Cards</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #edf5f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #176b68;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+            margin-top: 10px;
+            color: #d8eeee;
+        }
+
+        nav {
+            background-color: #104e4c;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #a8e5dc;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .intro h2 {
+            color: #176b68;
+            font-size: 26px;
+        }
+
+        .intro p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .card-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 20px auto 40px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            min-height: 430px;
+            padding: 18px;
+            margin: 5px;
+            border: 2px solid #c9e2df;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 70, 65, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 18px rgba(0, 70, 65, 0.16);
+            border-color: #176b68;
+        }
+
+        .card img {
+            width: 100%;
+            height: 155px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #d5e7e4;
+        }
+
+        .card h3 {
+            color: #176b68;
+            font-size: 21px;
+            margin: 15px 0 8px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            min-height: 65px;
+        }
+
+        .price {
+            color: #d47739;
+            font-size: 19px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        button {
+            background-color: #176b68;
+            color: white;
+            padding: 10px 22px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background-color: #104e4c;
+        }
+
+        .box-info {
+            width: 85%;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #dcefeb;
+            border: 2px dashed #176b68;
+            border-radius: 10px;
+        }
+
+        .box-info h2 {
+            color: #176b68;
+            text-align: center;
+        }
+
+        .box-info p {
+            line-height: 1.7;
+        }
+
+        .example {
+            background-color: white;
+            padding: 15px;
+            border: 3px solid #d47739;
+            margin-top: 15px;
+            border-radius: 7px;
+            text-align: center;
+        }
+
+        .benefits {
+            width: 90%;
+            max-width: 1000px;
+            margin: 35px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .benefit {
+            background-color: white;
+            border-left: 5px solid #176b68;
+            padding: 20px;
+            width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0, 70, 65, 0.08);
+            text-align: center;
+        }
+
+        .benefit h3 {
+            color: #176b68;
+        }
+
+        .benefit p {
+            color: #666;
+            line-height: 1.5;
+            font-size: 14px;
+        }
+
+        .shopping-guide {
+            width: 85%;
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            border: 2px solid #c9e2df;
+        }
+
+        .shopping-guide h2 {
+            text-align: center;
+            color: #176b68;
+        }
+
+        .shopping-guide li {
+            padding: 8px;
+            line-height: 1.5;
+        }
+
+        .contact {
+            background-color: #dcefeb;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 35px;
+        }
+
+        .contact h2 {
+            color: #176b68;
+        }
+
+        .contact p {
+            line-height: 1.7;
+        }
+
+        footer {
+            background-color: #104e4c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 6px;
+            color: #e0f2ef;
+        }
+
+        @media (max-width: 650px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .card-container {
+                width: 95%;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .benefit {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Shopping Corner</h1>
+        <p>Discover Products and Services at One Place</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#boxmodel">CSS Box Model</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="intro" id="home">
+        <h2>Welcome to Smart Shopping Corner</h2>
+        <p>
+            Explore our collection of useful products and services
+            designed for students, families and everyday needs.
+            We aim to provide a simple and enjoyable shopping experience.
+        </p>
+    </section>
+
+    <section class="card-container" id="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30a?w=500&q=80"
+                 alt="Wireless headphones">
+
+            <h3>Wireless Headphones</h3>
+
+            <p>
+                Enjoy your favourite music with comfortable wireless
+                headphones and clear sound quality.
+            </p>
+
+            <div class="price">₹1,499</div>
+
+            <button onclick="alert('Thank you for exploring Headphones!')">
+                View Product
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
+                 alt="Wrist watch">
+
+            <h3>Classic Watch</h3>
+
+            <p>
+                A simple and stylish watch suitable for daily use
+                and special occasions.
+            </p>
+
+            <div class="price">₹999</div>
+
+            <button onclick="alert('Thank you for exploring the Watch!')">
+                View Product
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&q=80"
+                 alt="Laptop">
+
+            <h3>Student Laptop</h3>
+
+            <p>
+                A useful laptop choice for studying, online classes,
+                programming and everyday tasks.
+            </p>
+
+            <div class="price">₹35,999</div>
+
+            <button onclick="alert('Thank you for exploring the Laptop!')">
+                View Product
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=500&q=80"
+                 alt="Modern chair">
+
+            <h3>Study Chair</h3>
+
+            <p>
+                A comfortable chair for studying, reading books
+                and working on your computer.
+            </p>
+
+            <div class="price">₹2,499</div>
+
+            <button onclick="alert('Thank you for exploring the Study Chair!')">
+                View Product
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&q=80"
+                 alt="Books">
+
+            <h3>Study Books</h3>
+
+            <p>
+                Useful books and learning materials for students
+                who want to improve their knowledge.
+            </p>
+
+            <div class="price">₹499</div>
+
+            <button onclick="alert('Thank you for exploring Study Books!')">
+                View Product
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&q=80"
+                 alt="Camera">
+
+            <h3>Digital Camera</h3>
+
+            <p>
+                Capture memorable moments with a useful camera
+                for photography and creative projects.
+            </p>
+
+            <div class="price">₹8,999</div>
+
+            <button onclick="alert('Thank you for exploring the Camera!')">
+                View Product
+            </button>
+        </div>
+
+    </section>
+
+    <section class="intro" id="services">
+        <h2>Our Popular Services</h2>
+        <p>We also provide simple services to make your work easier.</p>
+    </section>
+
+    <section class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80"
+                 alt="Web development">
+
+            <h3>Web Development</h3>
+
+            <p>
+                Basic website design and development using HTML,
+                CSS and other web technologies.
+            </p>
+
+            <div class="price">Starting ₹999</div>
+
+            <button onclick="alert('Web Development service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&q=80"
+                 alt="Graphic design">
+
+            <h3>Graphic Designing</h3>
+
+            <p>
+                Creative posters, banners and simple designs
+                for personal and educational projects.
+            </p>
+
+            <div class="price">Starting ₹499</div>
+
+            <button onclick="alert('Graphic Designing service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&q=80"
+                 alt="Computer learning">
+
+            <h3>Computer Learning</h3>
+
+            <p>
+                Learn basic computer skills, programming concepts
+                and useful digital tools.
+            </p>
+
+            <div class="price">Starting ₹299</div>
+
+            <button onclick="alert('Computer Learning service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=500&q=80"
+                 alt="Technical support">
+
+            <h3>Technical Support</h3>
+
+            <p>
+                Get basic help with computer problems, software
+                installation and common technical issues.
+            </p>
+
+            <div class="price">Starting ₹199</div>
+
+            <button onclick="alert('Technical Support service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=500&q=80"
+                 alt="Online consultation">
+
+            <h3>Online Consultation</h3>
+
+            <p>
+                Get guidance about digital tools, student projects
+                and basic computer-related questions.
+            </p>
+
+            <div class="price">Starting ₹299</div>
+
+            <button onclick="alert('Online Consultation service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500&q=80"
+                 alt="Online classes">
+
+            <h3>Online Classes</h3>
+
+            <p>
+                Improve your skills through online learning
+                and beginner-friendly educational sessions.
+            </p>
+
+            <div class="price">Starting ₹399</div>
+
+            <button onclick="alert('Online Classes service selected!')">
+                Explore Service
+            </button>
+        </div>
+
+    </section>
+
+    <section class="intro" id="benefits">
+        <h2>Why Choose Smart Shopping Corner?</h2>
+        <p>We focus on providing a simple and helpful experience.</p>
+    </section>
+
+    <section class="benefits">
+
+        <div class="benefit">
+            <h3>Quality Products</h3>
+            <p>Explore useful products selected for everyday needs.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>Affordable Prices</h3>
+            <p>Find products and services at reasonable prices.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>Easy Shopping</h3>
+            <p>Browse different categories through a simple website.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>Helpful Support</h3>
+            <p>Get assistance and information about available services.</p>
+        </div>
+
+    </section>
+
+    <section class="shopping-guide">
+        <h2>Simple Shopping Guide</h2>
+
+        <p>Follow these simple steps to explore our website:</p>
+
+        <ol>
+            <li>Visit the Products section to see available items.</li>
+            <li>Read the product description and check its price.</li>
+            <li>Click the View Product button to see a message.</li>
+            <li>Explore the Services section for additional options.</li>
+            <li>Visit the Contact section for support information.</li>
+        </ol>
+
+        <p>
+            This website is a basic demonstration project.
+            The product buttons show sample messages and do not
+            process real orders or payments.
+        </p>
+    </section>
+
+    <section class="box-info" id="boxmodel">
+        <h2>Understanding the CSS Box Model</h2>
+
+        <p>
+            The CSS Box Model explains how every HTML element is displayed
+            as a rectangular box. It contains four main parts:
+        </p>
+
+        <ul>
+            <li><b>Content:</b> The actual text or image inside an element.</li>
+            <li><b>Padding:</b> Space between the content and border.</li>
+            <li><b>Border:</b> The line surrounding the padding and content.</li>
+            <li><b>Margin:</b> Space outside the border.</li>
+        </ul>
+
+        <p>
+            The <b>box-sizing: border-box</b> property makes the specified
+            width and height include the content, padding and border.
+            This helps in creating properly sized cards.
+        </p>
+
+        <div class="example">
+            <b>Example of a CSS Box</b>
+            <p style="margin: 8px;">
+                This box uses margin, padding, border and background color.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact and Customer Support</h2>
+
+        <p>
+            Have questions about our products or services?
+            We are happy to help you.
+        </p>
+
+        <p><b>Email:</b> support@smartshopping.com</p>
+        <p><b>Phone:</b> +91 98765 43210</p>
+        <p><b>Working Hours:</b> Monday to Saturday, 9 AM to 6 PM</p>
+
+        <button onclick="alert('Thank you for visiting Smart Shopping Corner!')">
+            Contact Us
+        </button>
+    </section>
+
+    <footer>
+        <p><b>Made by Dapinder Singh</b></p>
+        <p>First Year B.E. Computer Science Engineering</p>
+        <p>HTML5 and CSS3 Mini Project</p>
+        <p>Smart Shopping Corner | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

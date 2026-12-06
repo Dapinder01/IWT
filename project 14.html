@@ -1,0 +1,388 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Corner - Food Menu</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8ef;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(120deg, #245b32, #65a45c);
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+header p {
+    font-size: 17px;
+    color: #e5f5df;
+}
+
+nav {
+    background-color: #183f25;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 17px;
+}
+
+nav a:hover {
+    color: #ffc66e;
+}
+
+.banner {
+    background-color: #fff0d9;
+    padding: 28px;
+    text-align: center;
+    margin: 25px auto;
+    width: 90%;
+    border-radius: 12px;
+}
+
+.banner h2 {
+    color: #315f36;
+}
+
+.banner p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.section-title {
+    text-align: center;
+    color: #315f36;
+    margin: 35px 0 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.menu-container {
+    width: 92%;
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food-card {
+    background-color: white;
+    width: 300px;
+    padding: 17px;
+    border-radius: 13px;
+    text-align: center;
+    border: 1px solid #dcebd7;
+    border-bottom: 5px solid #e6a33c;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.13);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.food-card h3 {
+    color: #315f36;
+    font-size: 21px;
+}
+
+.food-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.price {
+    color: #d47c20;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 14px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e5f3df;
+    color: #315f36;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+button {
+    background-color: #315f36;
+    color: white;
+    padding: 11px 23px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d47c20;
+}
+
+.about {
+    width: 88%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #e5efdc;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #315f36;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.feature {
+    flex: 1 1 180px;
+    background-color: white;
+    padding: 18px;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.feature h3 {
+    color: #315f36;
+}
+
+.offer {
+    background-color: #315f36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    width: 90%;
+    border-radius: 12px;
+}
+
+.offer p {
+    color: #e4f3dc;
+}
+
+footer {
+    background-color: #183f25;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .banner {
+        width: 93%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 TASTY CORNER</h1>
+    <p>Fresh Food | Great Taste | Happy Moments</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#special">Special Offers</a>
+    <a href="#about">About Us</a>
+</nav>
+
+<section class="banner" id="home">
+    <h2>Welcome to Tasty Corner!</h2>
+    <p>
+        Enjoy delicious food, refreshing drinks and sweet desserts
+        at one place. We bring you a variety of tasty options
+        prepared with care and fresh ingredients.
+    </p>
+    <p><b>Good Food, Good Mood!</b></p>
+</section>
+
+<h2 class="section-title" id="menu">Our Popular Food Menu</h2>
+<p class="subtitle">Choose your favourite food from our collection</p>
+
+<section class="menu-container">
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Cheese pizza">
+        <span class="tag">Bestseller</span>
+        <h3>Cheese Pizza</h3>
+        <p>Delicious pizza topped with melted cheese, vegetables and fresh herbs.</p>
+        <div class="price">₹199</div>
+        <button onclick="alert('Cheese Pizza selected!')">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Classic burger">
+        <span class="tag">Popular</span>
+        <h3>Classic Burger</h3>
+        <p>A tasty burger with fresh vegetables, cheese and a soft bun.</p>
+        <div class="price">₹129</div>
+        <button onclick="alert('Classic Burger selected!')">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=80" alt="Pasta">
+        <span class="tag">Chef's Choice</span>
+        <h3>White Sauce Pasta</h3>
+        <p>Creamy pasta prepared with delicious sauce and fresh ingredients.</p>
+        <div class="price">₹179</div>
+        <button onclick="alert('Pasta selected!')">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Vegetable pizza">
+        <span class="tag">Special</span>
+        <h3>Veggie Pizza</h3>
+        <p>A colourful pizza loaded with fresh vegetables and cheese.</p>
+        <div class="price">₹229</div>
+        <button onclick="alert('Veggie Pizza selected!')">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500&q=80" alt="Chocolate shake">
+        <span class="tag">Refreshing</span>
+        <h3>Chocolate Shake</h3>
+        <p>A refreshing chocolate drink for a sweet and tasty break.</p>
+        <div class="price">₹99</div>
+        <button onclick="alert('Chocolate Shake selected!')">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80" alt="Cookies">
+        <span class="tag">Dessert</span>
+        <h3>Chocolate Cookies</h3>
+        <p>Freshly baked cookies with delicious chocolate pieces.</p>
+        <div class="price">₹79</div>
+        <button onclick="alert('Cookies selected!')">Order Now</button>
+    </div>
+
+</section>
+
+<section class="offer" id="special">
+    <h2>Special Food Offers!</h2>
+    <p>Enjoy our special menu and discover something delicious today.</p>
+    <h3>Great Taste at Great Prices!</h3>
+</section>
+
+<section class="about" id="about">
+    <h2>About Our Restaurant</h2>
+    <p>
+        Tasty Corner is a sample restaurant website designed to
+        display different food items in an attractive menu layout.
+        Our aim is to provide visitors with a simple way to explore
+        food categories, view prices and discover special offers.
+    </p>
+
+    <h2>Why Choose Us?</h2>
+
+    <div class="features">
+        <div class="feature">
+            <h3>🍃 Fresh Food</h3>
+            <p>Fresh ingredients and delicious food options.</p>
+        </div>
+
+        <div class="feature">
+            <h3>💰 Good Prices</h3>
+            <p>Different food choices at reasonable prices.</p>
+        </div>
+
+        <div class="feature">
+            <h3>⭐ Great Taste</h3>
+            <p>A variety of food items for different tastes.</p>
+        </div>
+    </div>
+
+    <h2>CSS Flexbox Used in This Project</h2>
+    <ul>
+        <li><b>display: flex:</b> Creates a flexible card layout.</li>
+        <li><b>flex-direction:</b> Controls row and column direction.</li>
+        <li><b>justify-content:</b> Aligns cards horizontally.</li>
+        <li><b>align-items:</b> Controls alignment along the cross axis.</li>
+        <li><b>flex-wrap:</b> Moves cards to another row when needed.</li>
+        <li><b>gap:</b> Adds space between cards.</li>
+        <li><b>flex:</b> Helps feature boxes adjust their width.</li>
+    </ul>
+</section>
+
+<footer>
+    <p><b>Made by Dapinder Singh</b></p>
+    <p>First Year B.E. Computer Science Engineering</p>
+    <p>HTML5 and CSS3 Mini Project - 14</p>
+</footer>
+
+</body>
+</html>
