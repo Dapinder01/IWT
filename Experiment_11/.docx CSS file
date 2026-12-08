@@ -1,1 +1,65 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(50, 30, 90, 0.13);
+}
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
+
+.topic {
+    transition: 0.3s ease;
+}
+
+.topic:hover {
+    background-color: #e2d7ff;
+    transform: translateY(-3px);
+}
+
+.project-item {
+    transition: 0.3s ease;
+}
+
+.project-item:hover {
+    background-color: #e2d7ff;
+    transform: translateY(-3px);
+}
+
+.example-box {
+    transition: 0.3s ease;
+}
+
+.example-box:hover {
+    box-shadow: 0 5px 12px rgba(50, 30, 90, 0.15);
+}
+
+.feature {
+    transition: 0.3s ease;
+}
+
+.feature:hover {
+    background-color: #eee8ff;
+    transform: translateX(5px);
+}
+
+.code-example {
+    transition: 0.3s ease;
+}
+
+.code-example:hover {
+    box-shadow: 0 5px 12px rgba(50, 30, 90, 0.2);
+}
+
 
