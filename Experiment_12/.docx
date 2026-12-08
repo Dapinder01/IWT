@@ -1,1 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Profile</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fdf3e9;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #49413c;
+        }
+
+        header {
+            background: linear-gradient(120deg, #8c4a32, #d98b60);
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            color: #fff0e6;
+            font-size: 17px;
+        }
+
+        nav {
+            background-color: #653725;
+            text-align: center;
+            padding: 14px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 13px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffd5b8;
+        }
+
+        
+        #profile {
+            width: 88%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        
+        .profile-card {
+            background-color: white;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 12px rgba(100, 55, 35, 0.08);
+            border-left: 5px solid #d98b60;
+        }
+
+        .profile-title {
+            color: #a65335;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .student-info {
+            background-color: #fff5ed;
+            padding: 17px;
+            border-radius: 9px;
+            margin-top: 15px;
+        }
+
+        .student-info p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin: 8px 0;
+        }
+
+        
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #d9a58b;
+            border-radius: 6px;
+            margin: 7px 0 15px;
+            font-size: 14px;
+        }
+
+    
+        .skills h3 {
+            color: #a65335;
+        }
+
+        .skills li {
+            margin: 12px 0;
+        }
+
+        
+        p {
+            color: #5e514b;
+        }
+
+        .special {
+            color: #d16c3d;
+            font-weight: bold;
+        }
+
+        #important {
+            color: #853a24;
+            font-weight: bold;
+        }
+
+        
+        .inheritance {
+            color: #80513d;
+            font-size: 17px;
+        }
+
+        .inheritance span {
+            font-weight: bold;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #f7dfd0;
+            color: #91472d;
+            padding: 7px 13px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #b96643;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #85442c;
+        }
+
+        .quote {
+            background-color: #fff0e5;
+            padding: 18px;
+            text-align: center;
+            border-radius: 8px;
+            color: #91472d;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #653725;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 35px;
+        }
+
+        footer p {
+            color: #fff0e6;
+            margin: 6px;
+        }
+
+        @media (max-width: 600px) {
+            #profile {
+                width: 93%;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .profile-card {
+                padding: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Student Profile</h1>
+        <p>Learning Today, Building Tomorrow!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#learning">Learning</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div id="profile">
+
+        
+        <section class="profile-card" id="home">
+            <h2 class="profile-title">Hello, I am Dapinder Singh!</h2>
+
+            <p style="text-align: center;">
+                Welcome to my personal student webpage. This page shares
+                my educational background, interests, skills and learning journey.
+            </p>
+
+            <div style="text-align: center; margin-top: 18px;">
+                <span class="tag">B.E. Student</span>
+                <span class="tag">Computer Science</span>
+                <span class="tag">First Year</span>
+            </div>
+        </section>
+
+        
+        <section class="profile-card" id="about">
+            <h2 class="profile-title">About Me</h2>
+
+            <div class="student-info">
+                <p><b>Name:</b> Dapinder Singh</p>
+                <p><b>Course:</b> B.E. Computer Science Engineering</p>
+                <p><b>Year:</b> First Year</p>
+                <p><b>Department:</b> Computer Science</p>
+                <p><b>Interests:</b> Technology, Coding and Web Development</p>
+                <p><b>Hobbies:</b> Learning new things, exploring technology and solving problems</p>
+            </div>
+
+            <p>
+                I am a first-year engineering student who is interested in
+                computers and technology. I enjoy learning programming,
+                creating simple websites and exploring new ideas.
+                My goal is to improve my technical knowledge and become
+                a better developer.
+            </p>
+        </section>
+
+        
+        <section class="profile-card skills" id="skills">
+            <h2 class="profile-title">My Skills and Interests</h2>
+
+            <div class="student-info">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>HTML - Creating webpage structures</li>
+                    <li>CSS - Styling and designing webpages</li>
+                    <li>C Programming - Learning basic programming logic</li>
+                    <li>Python - Exploring programming fundamentals</li>
+                    <li>Basic Computer Knowledge</li>
+                </ul>
+            </div>
+
+            <div class="student-info">
+                <h3>Personal Interests</h3>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Artificial Intelligence</li>
+                    <li>Learning New Technologies</li>
+                    <li>Creative Problem Solving</li>
+                </ul>
+            </div>
+        </section>
+
+        
+        <section class="profile-card" id="learning">
+            <h2 class="profile-title">My Learning Journey</h2>
+
+            <p>
+                During my first year of engineering, I am learning the
+                fundamentals of programming and web development.
+                I believe that practical projects are a good way to
+                understand technical concepts.
+            </p>
+
+            <div class="student-info">
+                <h3>My Current Learning Goals</h3>
+                <ol>
+                    <li>Improve my HTML and CSS knowledge.</li>
+                    <li>Practice C programming regularly.</li>
+                    <li>Learn Python programming.</li>
+                    <li>Create more mini projects.</li>
+                    <li>Understand how real websites are developed.</li>
+                </ol>
+            </div>
+
+            <div class="quote">
+                "Every expert was once a beginner. Keep learning and keep growing!"
+            </div>
+        </section>
+
+        
+        <section class="profile-card">
+            <h2 class="profile-title">CSS Selectors Demonstration</h2>
+
+            <p>This paragraph uses an element selector.</p>
+
+            <p class="special">
+                This paragraph uses a class selector.
+            </p>
+
+            <p id="important">
+                This paragraph uses an ID selector.
+            </p>
+
+            <p>
+                The input field below demonstrates an attribute selector.
+            </p>
+
+            <input type="text" placeholder="Enter your name">
+
+            <p>
+                The skills heading and list demonstrate combined selectors.
+            </p>
+        </section>
+
+
+        <section class="profile-card">
+            <h2 class="profile-title">CSS Specificity</h2>
+
+            <p>
+                CSS specificity decides which style is applied when
+                multiple CSS rules target the same HTML element.
+            </p>
+
+            <p>This paragraph is styled using an element selector.</p>
+
+            <p class="special">
+                This paragraph uses a class selector, which has higher
+                specificity than an element selector.
+            </p>
+
+            <p id="important" class="special">
+                This paragraph uses both ID and class selectors.
+                The ID selector has higher specificity.
+            </p>
+        </section>
+
+        
+        <section class="profile-card inheritance">
+            <h2 class="profile-title">CSS Inheritance</h2>
+
+            <p>
+                Inheritance allows some CSS properties from a parent
+                element to pass to its child elements.
+                <span>This bold text inherits the parent's text color.</span>
+            </p>
+        </section>
+
+
+        <section class="profile-card" id="contact">
+            <h2 class="profile-title">Contact Me</h2>
+
+            <p>
+                Feel free to leave a message using the form below.
+            </p>
+
+            <form onsubmit="alert('Thank you for your message!'); return false;">
+                <label>Your Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email Address:</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Your Message:</label>
+                <input type="text" placeholder="Write your message" required>
+
+                <button type="submit">Submit Message</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer>
+        <p><b>Made by Dapinder Singh</b></p>
+        <p>First Year B.E. Computer Science Engineering</p>
+        <p>HTML5 and CSS3 Mini Project</p>
+    </footer>
+
+</body>
+</html>
 
