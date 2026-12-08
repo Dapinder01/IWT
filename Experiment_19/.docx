@@ -1,1 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f1f4f8;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #304b70;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .welcome {
+            background-color: #dce8f5;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .custom-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #d0d0d0;
+            height: 100%;
+        }
+
+        .custom-card h5 {
+            color: #304b70;
+        }
+
+        .custom-btn {
+            background-color: #45658c;
+            color: white;
+        }
+
+        .custom-btn:hover {
+            background-color: #263b5e;
+            color: white;
+        }
+
+        .section-title {
+            color: #304b70;
+            font-weight: bold;
+        }
+
+        .announcement {
+            background-color: #dce8f5;
+            border-left: 5px solid #45658c;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+        }
+
+        .table thead {
+            background-color: #304b70;
+            color: white;
+        }
+
+        footer {
+            background-color: #304b70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">Student Portal</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#attendance">Attendance</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timetable">Timetable</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#announcements">Updates</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container my-4" id="home">
+
+        <div class="welcome text-center">
+            <h2>Welcome to Student Portal</h2>
+
+            <p class="text-secondary">
+                Manage your studies, check your courses, view attendance
+                and stay updated with college activities.
+                Your academic journey starts here!
+            </p>
+
+            <button class="btn custom-btn"
+                onclick="location.href='#courses'">
+                Explore Portal
+            </button>
+        </div>
+
+    </div>
+
+    <div class="container my-4">
+
+        <h3 class="section-title mb-3">Student Information</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Student Name</h5>
+                    <p class="mb-0">Your Name</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Course</h5>
+                    <p class="mb-0">B.E. Computer Science</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Semester</h5>
+                    <p class="mb-0">1st Semester</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Academic Year</h5>
+                    <p class="mb-0">2026 - 2027</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Department</h5>
+                    <p class="mb-0">Computer Science</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Student Status</h5>
+                    <p class="mb-0 text-success">Active Student</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="courses">
+
+        <h3 class="section-title mb-3">My Courses</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>Mathematics</h5>
+                    <p>Engineering Mathematics</p>
+                    <button class="btn custom-btn btn-sm">View Course</button>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>C Programming</h5>
+                    <p>Programming Fundamentals</p>
+                    <button class="btn custom-btn btn-sm">View Course</button>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>FCS</h5>
+                    <p>Fundamentals of Computer Science</p>
+                    <button class="btn custom-btn btn-sm">View Course</button>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>IWT</h5>
+                    <p>Internet and Web Technology</p>
+                    <button class="btn custom-btn btn-sm">View Course</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="attendance">
+
+        <h3 class="section-title mb-3">Attendance Details</h3>
+
+        <div class="card custom-card p-4">
+
+            <div class="row text-center">
+
+                <div class="col-md-3 mb-3">
+                    <h5>Mathematics</h5>
+                    <h3 class="text-success">90%</h3>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h5>C Programming</h5>
+                    <h3 class="text-primary">85%</h3>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h5>FCS</h5>
+                    <h3 class="text-success">88%</h3>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h5>IWT</h5>
+                    <h3 class="text-success">92%</h3>
+                </div>
+
+            </div>
+
+            <p class="text-secondary text-center mb-0">
+                Sample attendance details for demonstration.
+            </p>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="timetable">
+
+        <h3 class="section-title mb-3">Weekly Class Timetable</h3>
+
+        <div class="card custom-card p-3">
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped text-center">
+
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>9:00 AM</th>
+                            <th>10:00 AM</th>
+                            <th>11:00 AM</th>
+                            <th>12:00 PM</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>Mathematics</td>
+                            <td>C Programming</td>
+                            <td>FCS</td>
+                            <td>IWT</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>C Programming</td>
+                            <td>Mathematics</td>
+                            <td>IWT</td>
+                            <td>FCS</td>
+                        </tr>
+
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>FCS</td>
+                            <td>IWT</td>
+                            <td>Mathematics</td>
+                            <td>C Programming</td>
+                        </tr>
+
+                        <tr>
+                            <td>Thursday</td>
+                            <td>IWT</td>
+                            <td>FCS</td>
+                            <td>C Programming</td>
+                            <td>Mathematics</td>
+                        </tr>
+
+                        <tr>
+                            <td>Friday</td>
+                            <td>Mathematics</td>
+                            <td>FCS</td>
+                            <td>IWT</td>
+                            <td>C Programming</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+            <p class="text-secondary mb-0">
+                This is a sample timetable for student demonstration.
+            </p>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="announcements">
+
+        <h3 class="section-title mb-3">College Announcements</h3>
+
+        <div class="announcement">
+            <h5>Upcoming Examinations</h5>
+            <p class="mb-0">
+                Students should regularly check their syllabus and
+                prepare for upcoming college assessments.
+            </p>
+        </div>
+
+        <div class="announcement">
+            <h5>Library Updates</h5>
+            <p class="mb-0">
+                Students can visit the library to access books,
+                notes and other study materials.
+            </p>
+        </div>
+
+        <div class="announcement">
+            <h5>Technical Events</h5>
+            <p class="mb-0">
+                Students are encouraged to participate in coding
+                competitions and technical activities.
+            </p>
+        </div>
+
+        <div class="announcement">
+            <h5>Assignment Submission</h5>
+            <p class="mb-0">
+                Complete your assignments and submit them before
+                the given deadlines.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="container my-5">
+
+        <h3 class="section-title mb-3">Examination Details</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>CAT 1</h5>
+                    <p>First college assessment examination.</p>
+                    <span class="text-success">Completed</span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>CAT 2</h5>
+                    <p>Second college assessment examination.</p>
+                    <span class="text-primary">Assessment</span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card custom-card p-3">
+                    <h5>Practical Exams</h5>
+                    <p>Practical evaluation and lab performance.</p>
+                    <span class="text-warning">Upcoming</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <h3 class="section-title mb-3">Student Facilities</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>Library</h5>
+                    <p>Books, notes and learning resources.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>Computer Lab</h5>
+                    <p>Practical computer learning facilities.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>Sports</h5>
+                    <p>Indoor and outdoor sports activities.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card custom-card p-3 text-center">
+                    <h5>Student Support</h5>
+                    <p>Guidance and academic assistance.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="contact">
+
+        <h3 class="section-title mb-3">Contact / Student Help</h3>
+
+        <div class="card custom-card p-4">
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Student Name</label>
+                    <input type="text" class="form-control"
+                        placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-control"
+                        placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Select Subject</label>
+
+                    <select class="form-select">
+                        <option>Select a subject</option>
+                        <option>Mathematics</option>
+                        <option>C Programming</option>
+                        <option>FCS</option>
+                        <option>IWT</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Your Message</label>
+                    <textarea class="form-control" rows="3"
+                        placeholder="Write your message"></textarea>
+                </div>
+
+                <button type="submit" class="btn custom-btn">
+                    Submit
+                </button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <footer>
+        <h5>Student Portal</h5>
+        <p class="mb-1">Your Digital Space for Learning and Growth</p>
+        <p class="mb-0">Created using HTML, CSS and Bootstrap</p>
+        <p class="mb-0">Created by Dapinder singh</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
 
