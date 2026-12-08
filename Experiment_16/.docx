@@ -1,1 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Magic Corner</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f1fb;
+    color: #44364b;
+}
+
+header {
+    background: linear-gradient(120deg, #59356f, #a65b9b);
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin: 0;
+}
+
+header p {
+    color: #f4ddf1;
+    font-size: 16px;
+}
+
+nav {
+    background-color: #452653;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb9df;
+    text-decoration: underline;
+}
+
+.banner {
+    background-color: #f0e0f4;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 25px auto;
+    width: 90%;
+    border-radius: 12px;
+}
+
+.banner h2 {
+    color: #75427f;
+}
+
+.banner p {
+    color: #66576b;
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 23px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(70, 30, 80, 0.08);
+    border-left: 5px solid #a65b9b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h2::before {
+    content: "✦ ";
+    color: #d17ab1;
+}
+
+.card h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background-color: #d17ab1;
+    margin-top: 9px;
+}
+
+.card h2 {
+    color: #75427f;
+}
+
+.card p {
+    color: #66576b;
+    line-height: 1.8;
+}
+
+.example-list li:first-child {
+    color: #a33c85;
+    font-weight: bold;
+}
+
+.example-list li:last-child {
+    color: #75427f;
+    font-weight: bold;
+}
+
+.example-list li:nth-child(2) {
+    background-color: #f8e8f4;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #a65b9b;
+    border-color: #a65b9b;
+    background-color: #fff8fd;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #d4b4d1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+input[type="checkbox"]:checked {
+    accent-color: #a65b9b;
+}
+
+.demo-button {
+    background-color: #87518e;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.demo-button:hover {
+    background-color: #59356f;
+    transform: scale(1.05);
+}
+
+.special-text::first-letter {
+    font-size: 32px;
+    color: #a65b9b;
+    font-weight: bold;
+}
+
+.first-line::first-line {
+    color: #a33c85;
+    font-weight: bold;
+}
+
+::selection {
+    background-color: #dca5d2;
+    color: #452653;
+}
+
+.quote {
+    background-color: #f5e6f3;
+    padding: 22px;
+    border-radius: 9px;
+    font-style: italic;
+    color: #75427f;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.quote::before {
+    content: "“";
+    font-size: 35px;
+    color: #a65b9b;
+}
+
+.quote::after {
+    content: "”";
+    font-size: 35px;
+    color: #a65b9b;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.step {
+    flex: 1 1 180px;
+    background-color: #f7eaf6;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.step h3 {
+    color: #75427f;
+}
+
+footer {
+    background-color: #452653;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+footer p {
+    color: #f4ddf1;
+    margin: 6px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .container {
+        width: 93%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>✨ CSS MAGIC CORNER</h1>
+    <p>Discover the Magic of Pseudo-Classes and Pseudo-Elements</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#classes">Pseudo-Classes</a>
+    <a href="#elements">Pseudo-Elements</a>
+    <a href="#examples">Examples</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="banner" id="home">
+    <h2>Welcome to CSS Magic Corner!</h2>
+    <p>
+        CSS has many interesting features that make websites
+        more attractive and interactive. In this project,
+        we explore pseudo-classes and pseudo-elements through
+        simple examples and practical demonstrations.
+    </p>
+</section>
+
+<main class="container">
+
+    <section class="card">
+        <h2>Introduction to CSS Pseudo Selectors</h2>
+        <p class="special-text">
+            Pseudo-classes and pseudo-elements are special CSS
+            selectors. They help us style elements based on
+            their state, position or specific parts of their content.
+        </p>
+        <p>
+            These selectors are useful for creating interactive
+            buttons, attractive headings, selected text effects,
+            and decorative designs without adding extra HTML elements.
+        </p>
+    </section>
+
+    <section class="card" id="classes">
+        <h2>What Are Pseudo-Classes?</h2>
+        <p>
+            Pseudo-classes apply styles when an HTML element is
+            in a particular state or position.
+        </p>
+
+        <h3>Common Pseudo-Classes</h3>
+
+        <ul class="example-list">
+            <li>:first-child - Selects the first child element.</li>
+            <li>:nth-child(2) - Selects the second child element.</li>
+            <li>:last-child - Selects the last child element.</li>
+            <li>:hover - Applies style when the mouse moves over an element.</li>
+            <li>:focus - Applies style when an input field is selected.</li>
+            <li>:checked - Styles a selected checkbox or radio button.</li>
+        </ul>
+
+        <p>
+            The navigation links, list items and input fields
+            on this page demonstrate different pseudo-classes.
+        </p>
+    </section>
+
+    <section class="card" id="elements">
+        <h2>What Are Pseudo-Elements?</h2>
+        <p>
+            Pseudo-elements allow us to style specific parts
+            of an element or insert decorative content through CSS.
+        </p>
+
+        <h3>Common Pseudo-Elements</h3>
+
+        <ul>
+            <li>::before - Inserts content before an element's content.</li>
+            <li>::after - Inserts content after an element's content.</li>
+            <li>::first-letter - Styles the first letter of text.</li>
+            <li>::first-line - Styles the first line of a paragraph.</li>
+            <li>::selection - Styles text selected by the user.</li>
+        </ul>
+
+        <p>
+            The star before each heading and the decorative line
+            below headings are created using ::before and ::after.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>How ::Before and ::After Work</h2>
+
+        <p>
+            The ::before and ::after pseudo-elements insert content
+            using the CSS content property. They can add symbols,
+            decorative lines and other visual effects without
+            changing the HTML code.
+        </p>
+
+        <div class="quote">
+            CSS makes simple webpages more creative and interesting!
+        </div>
+    </section>
+
+    <section class="card" id="examples">
+        <h2>Try These Interactive CSS Effects</h2>
+
+        <h3>1. Hover Effect</h3>
+        <p>Move your mouse over the button to see the colour and size change.</p>
+
+        <button class="demo-button"
+            onclick="alert('You clicked the CSS demo button!')">
+            Explore CSS
+        </button>
+
+        <h3>2. Focus Effect</h3>
+        <p>Click inside the input field to see the focus effect.</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <h3>3. Checked Effect</h3>
+        <p>Select the checkbox below.</p>
+
+        <label>
+            <input type="checkbox" style="width: auto;">
+            I have learned CSS pseudo-classes.
+        </label>
+
+        <h3>4. First Letter Effect</h3>
+        <p class="special-text">
+            This paragraph demonstrates the first-letter pseudo-element.
+            Its first letter is larger and has a different colour.
+        </p>
+
+        <h3>5. First Line Effect</h3>
+        <p class="first-line">
+            This paragraph demonstrates the first-line pseudo-element.
+            It styles the first visible line of the paragraph.
+            Resize the browser to see how the line changes.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Steps to Learn CSS Selectors</h2>
+
+        <div class="steps">
+            <div class="step">
+                <h3>Step 1</h3>
+                <p>Understand basic HTML elements and CSS selectors.</p>
+            </div>
+
+            <div class="step">
+                <h3>Step 2</h3>
+                <p>Practice hover, focus and child pseudo-classes.</p>
+            </div>
+
+            <div class="step">
+                <h3>Step 3</h3>
+                <p>Use before, after and first-letter pseudo-elements.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>What I Learned</h2>
+        <p>
+            Through this mini project, I learned how to use
+            pseudo-classes and pseudo-elements in CSS. I also
+            understood how to create interactive effects and
+            decorative content without modifying the HTML structure.
+        </p>
+
+        <ul>
+            <li>Creating hover and focus effects.</li>
+            <li>Styling first-child and last-child elements.</li>
+            <li>Using the ::before and ::after properties.</li>
+            <li>Changing the appearance of selected text.</li>
+            <li>Creating attractive headings and buttons.</li>
+            <li>Improving the appearance of a webpage using CSS.</li>
+        </ul>
+    </section>
+
+    <section class="card" id="contact">
+        <h2>Contact and Feedback</h2>
+        <p>
+            Thank you for visiting my CSS project.
+            You can write a short feedback message below.
+        </p>
+
+        <form onsubmit="alert('Thank you for your feedback!'); return false;">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Your Feedback</label>
+            <textarea rows="4" placeholder="Write your feedback here..." required></textarea>
+
+            <button class="demo-button" type="submit">Submit Feedback</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p><b>Made by Dapinder Singh</b></p>
+    <p>First Year B.E. Computer Science Engineering</p>
+    <p>HTML5 and CSS3 Mini Project - 16</p>
+</footer>
+
+</body>
+</html>
