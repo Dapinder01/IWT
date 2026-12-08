@@ -1,1 +1,130 @@
+<html>
+    <head>
+         <h1 style="background-color:bisque; text-align: center; color: brown;">D.P INSTITUE OF ENGINEERING AND TECHNOLOGY(DPIET)</h1>  
+     </p>
+        <h1  style="font-style: italic; color: brown;" align="center"> Innovation ,Knowledge ,Excellence</h1>
 
+    </head>
+    <body style="background-color: gray;">
+        <form style="background-color:lavenderblush;">
+  
+
+  <table width="100%" cellpadding="10">
+    <tr>
+      <td width="50%" valign="top">
+        <h2 style="color: brown;">Candidate Personal Details</h2>
+        
+        <label>1. Full Name:</label><br>
+        <input type="text" name="Full Name" required minlength="3" maxlength="50" placeholder="Enter full name" style="width: 100%;"><br><br>
+        
+        <label>2. Father's Name:</label><br>
+        <input type="text" name="fathername" required maxlength="50" placeholder="Enter father's name" style="width: 100%;"><br><br>
+        
+        <label>3. Mother's Name:</label><br>
+        <input type="text" name="mothername" required maxlength="50" placeholder="Enter mother's name" style="width: 100%;"><br><br>
+
+        <label>4. Create Password:</label><br>
+        <input type="password" name="password" required minlength="8" placeholder="Minimum 8 characters" style="width: 100%;"><br><br>
+        
+        <label>5. Date of Birth:</label><br>
+        <input type="date" name="dob" required max="2008-12-31" style="width: 100%;"><br><br>
+        
+        <label>6. Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other<br><br>
+        
+        <label>7. Category:</label><br>
+        <select name="category" required style="width: 100%;">
+          <option value="" disabled selected>Select Category</option>
+          <option value="General">General</option>
+          <option value="OBC">OBC</option>
+          <option value="SC">SC</option>
+          <option value="ST">ST</option>
+        </select><br><br>
+        
+        <label>8. Email Address:</label><br>
+        <input type="email" name="email" required placeholder="name@gmail.com" style="width: 100%;"><br><br>
+        
+        <label>9. Phone Number:</label><br>
+        <input type="tel" name="phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number" style="width: 100%;"><br><br>
+        
+        <label>10. Permanent Address:</label><br>
+        <textarea name="address" rows="3" required minlength="10" placeholder="Enter full address" style="width: 100%;"></textarea>
+      </td>
+      
+      <td width="50%" valign="top">
+        <h2 style="color: brown;">Candidate Academic Details</h2>
+        
+        <label>1. Choose Board:</label><br>
+        <select name="board" required style="width: 100%;">
+          <option value="" disabled selected>Select Board</option>
+          <option value="CBSE">CBSE</option>
+          <option value="ICSE">ICSE</option>
+          <option value="State Board">State Board</option>
+        </select><br><br>
+        
+        <label>2. Roll Number:</label><br>
+        <input type="text" name="rollno" required maxlength="20" placeholder="Enter roll number" style="width: 100%;"><br><br>
+        
+        <label>3. Passing Year:</label><br>
+        <select name="passingyear" required style="width: 100%;">
+          <option value="" disabled selected>Select Year</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+        </select><br><br>
+        
+        <label>4. School/College Name:</label><br>
+        <input type="text" name="school" required maxlength="100" placeholder="Enter institution name" style="width: 100%;"><br><br>
+        
+        <label>5. Stream/Specialization:</label><br>
+        <select name="stream" required style="width: 100%;">
+          <option value="" disabled selected>Select Stream</option>
+          <option value="Science">Science</option>
+          <option value="Commerce">Commerce</option>
+          <option value="Arts">Arts</option>
+          <option value="Diploma">Diploma</option>
+        </select><br><br>
+        
+        <label>6. Total Marks Obtained:</label><br>
+        <input type="number" name="marksobtained" required min="0" placeholder="e.g. 450" style="width: 100%;"><br><br>
+        
+        <label>7. Maximum Total Marks:</label><br>
+        <input type="number" name="maxmarks" required min="1" placeholder="e.g. 500" style="width: 100%;"><br><br>
+        
+        <label>8. Percentage / CGPA:</label><br>
+        <input type="text" name="percentage" required placeholder="e.g. 90% or 9.5 CGPA" style="width: 100%;"><br><br>
+        
+        <label>9. Extracurricular Interests:</label><br>
+        <input type="checkbox" name="interest" value="Dancing"> Dancing
+        <input type="checkbox" name="interest" value="Music"> Music
+        <input type="checkbox" name="interest" value="Drama"> Drama
+        <input type="checkbox" name="interest" value="Fine Arts"> Fine Arts<br><br>
+        
+        <label>10. Declaration:</label><br>
+        <input type="checkbox" name="declaration" required> I hereby declare that all information provided above is correct.
+      </td>
+    </tr>
+
+    
+    <tr>
+      <td colspan="2" align="center">
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </td>
+    </tr>
+  </table>
+  <hr>
+<footer style="background-color: blanchedalmond;">
+    Thank you for registering with D.P Institute of Engineering and Technology! We have successfully received your details for Chit Utsav 2026. Our admissions team will review your application and contact you shortly with further updates regarding the admission process, counselor interactions, and next steps.>
+
+</footer>
+
+      </body>
+</html>
+</form>
+
+    </body>
+</html>
