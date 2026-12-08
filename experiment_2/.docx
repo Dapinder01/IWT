@@ -1,62 +1,117 @@
-<html>
+<!DOCTYPE html>
 <html>
 <head>
-    <title>CIET - CSE Department</title>
-     <header>
-
-        <p style="background-color: red;"> <h2 style="text-align: center;"><img src="https://www.chitkara.edu.in/CU_logo-footer.svg" alt="Chitkara logo">Chitkara Institute of Engineering &  Technology (CIET)</h2>  
-     </p>
-     <h2 style="text-align: center;">Department Of Computer Science And Engineering</h2>
-    </header>
+    <title>Dapinder Singh - Profile</title>
 </head>
+
 <body>
 
-     <a href="https://www.chitkara.edu.in/">Home</a> | 
-        <a href="https://www.chitkara.edu.in/pdf/mandatory-disclosures/Faculty-List.pdf">Faculty</a> | 
-        <a href="https://www.chitkara.edu.in/overview/campus-infrastructure/">Facilities</a> | 
- <hr>
- <section>
-    <article>
-<h3>Our Faculty of Computer Science Department</h3>
-<p>Dr. Kamal Dhanda (IWT), Dr. Arjun Puri (FOCS), Dr. Sharnjit (SPC), Dr. Swati (Maths)</p>
-<p><h4>Library and Learning Resources:</h4> Helps students gain knowledge through reference materials for exams, assignments, and research. Students are requested to use the peace of library and do their studies</p>
-<p><h4>Sports and Fitness Facilities:</h4> Encourages sports to maintain fitness, teamwork, discipline, and reduce stress. which helps them to maintain their physicall and mental peace and make them active.</p>
-<p><h4>Hostel Facilities:</h4> Provides accommodation and helps students become independent, responsible, and organized.  Students away from their parents come to hostel and we make them feel like their home with good food</p>
-</article>
-</section>
-    <h4>Specialisations Available In Our Department</h4>
-    <p>Data Science With CSE Core | Full Stack | Cyber Security | Cloud Computing | AI & ML (CSE)[cite: 1]</p>
+<header>
+    <h1 align="center" style="color: darkblue;">
+        DAPINDER SINGH
+    </h1>
+    <h3 align="center">
+        Computer Science Student | Chitkara University
+    </h3>
+    <hr>
+</header>
 
-    <h3>Four-Year Program in B.E. Computer Science and Engineering (CSE)</h3>
+<table width="100%" cellpadding="5">
+<tr>
+<td width="65%" valign="top">
 
-<table border="1" cellpadding="8" cellspacing="0">
-    <tr>
-        <th>Year</th>
-        <th>Subjects</th>
-        <th>Focus</th>
-    </tr>
-    <tr>
-        <td>1st Year</td>
-        <td>C Programming</td>
-        <td>Computer fundamentals and problem-solving</td>
-    </tr>
-    <tr>
-        <td>2nd Year</td>
-        <td>Java, OOPs, DBMS</td>
-        <td>Programming and database management</td>
-    </tr>
-    <tr>
-        <td>3rd Year</td>
-        <td>Python and DSA</td>
-        <td>Algorithms and automation</td>
-    </tr>
-    <tr>
-        <td>4th Year</td>
-        <td>Advanced DSA, Web Development</td>
-        <td>Projects and placement preparation</td>
-    </tr>
+    <h2 style="color: darkblue;">ABOUT ME</h2>
+    <p>
+        I am a Computer Science student interested in programming,business and financial markets. My goal is to
+        become a successful software engineer and make my  intrests and dreams in real world.
+    </p>
+
+    <h3>PERSONAL INFORMATION</h3>
+    <p><b>Name:</b> Dapinder Singh</p>
+    <p><b>Age:</b> 18 Years</p>
+    <p><b>Location:</b> Yamuna Nagar(City of Gold), Haryana</p>
+    <p><b>Qualification:</b> Class 10 and 12 (Non-Medical) and Currently Doing B.E at chitkara</p>
+    <p><b>Email:</b>
+    <a href="mailto:dapindersinghdelhi@gmail.com">For any type of enquiry Contact me here.</a></p>
+
+</td>
+
+<td width="35%" align="center" valign="top">
+    <img src="C:\Users\DELL\Documents\image.personal.png"
+         alt="My Profile Photo" height="210">
+
+    <h3 style="color: darkblue;">MY VISION</h3>
+    <p>Become a skilled software engineer, explore AI,
+       build projects and make my parents proud.My Real goal is not defined on my earnings or educations,it about beoming good human being.</p>
+</td>
+</tr>
 </table>
-    <p align="center">THANK YOU FOR VISITING OUR WEB PAGE | &copy; 2026 IT Department[cite: 1]</p>
+
+<hr>
+
+<h2 style="color: darkblue;">MY SKILLS, HOBBIES & INTERESTS</h2>
+
+<table border="1" width="100%" cellpadding="5" cellspacing="0">
+<tr>
+    <th>Category</th>
+    <th>Details</th>
+</tr>
+<tr>
+    <td>Technical Skills</td>
+    <td>C Programming, HTML, Web Development, DSA Learning</td>
+</tr>
+<tr>
+    <td>Hobbies</td>
+    <td>Cooking, Cricket, Driving, Spending Time with Family</td>
+</tr>
+
+<tr>
+    <td>Career Goals</td>
+    <td>9+ CGPA Target, Hackathons, Projects and Good Placements</td>
+</tr>
+<tr>
+    <td>Future Vision</td>
+    <td>Financial Independence, Build a Home for Parents,
+        Successful Career and Business</td>
+</tr>
+</table>
+
+<h3 style="color: darkblue;">EDUCATIONAL BACKGROUND</h3>
+
+<table border="1" width="100%" cellpadding="5" cellspacing="0">
+<tr>
+    <th>Qualification</th>
+    <th>Institution</th>
+</tr>
+<tr>
+    <td>Class 10</td>
+    <td>Mukand Lal Public School, Yamuna Nagar</td>
+</tr>
+<tr>
+    <td>Class 12</td>
+    <td>S.D. Model School, Yamuna Nagar</td>
+</tr>
+<tr>
+    <td>B.E. Computer Science</td>
+    <td>Chitkara University</td>
+</tr>
+</table>
+
+<hr>
+
+<footer>
+    <h3 align="center" style="color: darkblue;">
+        THANK YOU FOR VISITING MY PROFILE!
+    </h3>
+    <p align="center">
+        Learning Today | Building Tomorrow
+    </p>
+    <p align="center">
+        &copy; 2026 Dapinder Singh
+    </p>
+</footer>
 
 </body>
 </html>
+
+
