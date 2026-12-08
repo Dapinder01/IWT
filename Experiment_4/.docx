@@ -1,1 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DP JEE and NEET Online Batches</title>
+</head>
 
+<body>
+
+<header>
+    <h1 align="center" style="color: brown;">
+        D.P. JEE and NEET Online Batches
+    </h1>
+
+    <p align="center">
+        <a href="#speciality">Speciality</a> | 
+        <a href="#jee-batches">JEE Batches</a> | 
+        <a href="#neet-batches">NEET Batches</a>
+    </p>
+
+    <hr>
+</header>
+
+
+<h2 style="color: darkblue; text-align: center;">Course Information</h2>
+
+<table border="1" width="100%" cellpadding="5" cellspacing="0">
+    <tr>
+        <th>Benefits of Joining</th>
+        <th>How to Join</th>
+        <th>Important Information</th>
+    </tr>
+
+    <tr>
+        <td>
+            <ul>
+                <li>Expert online classes</li>
+                <li>Concept-based learning</li>
+                <li>Regular practice</li>
+            </ul>
+        </td>
+
+        <td>
+            <ol>
+                <li>Choose JEE or NEET.</li>
+                <li>Select your batch.</li>
+                <li>Check fees and contact us.</li>
+            </ol>
+        </td>
+
+        <td>
+            <ul>
+                <li>Attend classes regularly.</li>
+                <li>Complete assignments.</li>
+                <li>Revise and practise daily.</li>
+            </ul>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+
+<h2 style="color: darkblue; text-align: center;">Batches Overview</h2>
+<table border="1" width="100%" cellpadding="5" cellspacing="0">
+    <tr>
+        <th>Stream</th>
+        <th>Batch Name</th>
+        <th>Target</th>
+        <th>Subjects</th>
+        <th>Price</th>
+    </tr>
+    <tr>
+        <td><b>JEE</b></td>
+        <td>Shanti Batch</td>
+        <td>Class 11</td>
+        <td>Physics, Chemistry, Mathematics</td>
+        <td>Rs. 5,999</td>
+    </tr>
+    <tr>
+        <td><b>JEE</b></td>
+        <td>Shakti Batch</td>
+        <td>Class 12</td>
+        <td>Physics, Chemistry, Mathematics</td>
+        <td>Rs. 5,999</td>
+    </tr>
+    <tr>
+        <td><b>NEET</b></td>
+        <td>Rashi Batch</td>
+        <td>Class 11</td>
+        <td>Physics, Chemistry, Biology</td>
+        <td>Rs. 4,999</td>
+    </tr>
+    <tr>
+        <td><b>NEET</b></td>
+        <td>Vidya Batch</td>
+        <td>Class 12</td>
+        <td>Physics, Chemistry, Biology</td>
+        <td>Rs. 4,999</td>
+    </tr>
+</table>
+
+<hr>
+
+<section>
+    <h2 style="color: darkblue;">1. JEE Online Batches</h2>
+
+    <img src="https://wpmedia.prabhatkhabar.com/uploads/2024/01/iit-jee-main-and-advanced.jpg"
+         height="110" align="right" alt="JEE Preparation">
+
+    <p>
+        Master Physics, Chemistry, and Math with Class 11 (Shanti Batch) and Class 12 (Shakti Batch) at ₹5,999 each. Features top expert faculties, live/recorded interactive classes, DPPs, and comprehensive test series. Our students consistently excel, securing Top 100 All India Ranks (AIR) and 99.9+ percentiles in JEE Main & Advanced
+    </p>
+</section>
+
+<hr style="clear: both;">
+
+<section>
+    <h2 style="color: darkblue;">2. NEET Online Batches</h2>
+
+    <img src="https://medicaldialogues.in/h-upload/2023/02/27/203326-neet-pg-admission.webp"
+         height="110" align="right" alt="NEET Preparation">
+
+    <p>Build top-tier concepts in Physics, Chemistry, and Biology through Class 11 (Rashi Batch) and Class 12 (Vidya Batch) at ₹4,999 each. Includes expert mentorship, full-length mock tests, live doubt solving, and structured revision. Proven track record of top national results, with students securing Top 500 AIRs and 650+ marks.
+       </p>
+</section>
+
+<hr style="clear: both;" >
+
+
+<footer>
+    <h3 align="center" style="color: brown;">
+        Thank You for Visiting Our Website!
+    </h3>
+
+    <p align="center">
+        Learn Today, Succeed Tomorrow.
+    </p>
+</footer>
+
+</body>
+</html>
