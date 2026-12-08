@@ -1,1 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Daily Times - News Portal</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    color: #252f3e;
+}
+
+header {
+    background-color: #173b69;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.7rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #d8e6f7;
+    font-size: 1rem;
+}
+
+nav {
+    background-color: #102b4d;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+nav a:hover {
+    color: #ffd45e;
+}
+
+.breaking {
+    background-color: #f5d477;
+    color: #333;
+    padding: 0.9rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.welcome {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    line-height: 1.7;
+}
+
+.welcome h2 {
+    color: #173b69;
+}
+
+.section-title {
+    color: #173b69;
+    border-left: 5px solid #e6ae28;
+    padding-left: 12px;
+    font-size: 1.7rem;
+}
+
+.news-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.main-news {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.main-news img {
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 1.5rem;
+}
+
+.news-content h2 {
+    color: #173b69;
+    font-size: 1.6rem;
+}
+
+.news-content p {
+    line-height: 1.8;
+    color: #666;
+}
+
+.category {
+    color: #b77c00;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.side-news {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.side-card {
+    background-color: white;
+    padding: 1.2rem;
+    border-radius: 10px;
+    border-left: 4px solid #e6ae28;
+}
+
+.side-card h3 {
+    color: #173b69;
+    margin-top: 0;
+}
+
+.side-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.latest-news {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.3rem;
+    margin-top: 1.5rem;
+}
+
+.latest-card {
+    background-color: white;
+    padding: 1.3rem;
+    border-radius: 10px;
+    border-bottom: 4px solid #e6ae28;
+    transition: 0.3s;
+}
+
+.latest-card:hover {
+    transform: translateY(-5px);
+}
+
+.latest-card h3 {
+    color: #173b69;
+}
+
+.latest-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.read-more {
+    color: #b77c00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.category-section {
+    background-color: #dfe9f5;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.category-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.category-box {
+    background-color: white;
+    flex: 1 1 150px;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.category-box h3 {
+    color: #173b69;
+}
+
+.about {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #173b69;
+}
+
+footer {
+    background-color: #102b4d;
+    color: white;
+    text-align: center;
+    padding: 1.7rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+@media (max-width: 900px) {
+    .news-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .latest-news {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 2.1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        width: 94%;
+        margin: 1.2rem auto;
+    }
+
+    .latest-news {
+        grid-template-columns: 1fr;
+    }
+
+    .main-news img {
+        height: 13rem;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE DAILY TIMES</h1>
+    <p>Your Daily Source of News and Information</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#national">National</a>
+    <a href="#technology">Technology</a>
+    <a href="#sports">Sports</a>
+    <a href="#education">Education</a>
+</nav>
+
+<div class="breaking">
+    ★ BREAKING NEWS: Stay Updated With Today's Top Headlines ★
+</div>
+
+<main class="container" id="home">
+
+    <section class="welcome">
+        <h2>Welcome to The Daily Times</h2>
+        <p>
+            Get a simple overview of news from education, technology,
+            sports, science and the environment. Our sample news portal
+            brings different topics together in one organized webpage.
+        </p>
+    </section>
+
+    <h2 class="section-title">Today's Top Stories</h2>
+
+    <section class="news-layout">
+
+        <article class="main-news">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=900&q=80" alt="Newspaper and news">
+
+            <div class="news-content">
+                <span class="category">NATIONAL NEWS</span>
+                <h2>Education and Technology Are Changing the Future</h2>
+                <p>
+                    Educational institutions are increasingly focusing
+                    on technology, digital learning and practical skills.
+                    Students are getting new opportunities to explore
+                    modern subjects and develop their knowledge.
+                </p>
+                <p>
+                    Digital classrooms, online resources and practical
+                    projects are helping learners understand new topics
+                    in interesting ways.
+                </p>
+                <p><b>Category:</b> Education | <b>News Desk</b></p>
+            </div>
+        </article>
+
+        <aside class="side-news">
+
+            <div class="side-card" id="national">
+                <span class="category">NATIONAL</span>
+                <h3>Important National Updates</h3>
+                <p>
+                    Read about important developments from different
+                    parts of the country and public initiatives.
+                </p>
+            </div>
+
+            <div class="side-card" id="technology">
+                <span class="category">TECHNOLOGY</span>
+                <h3>New Technology Trends</h3>
+                <p>
+                    Explore developments in artificial intelligence,
+                    computers, software and digital tools.
+                </p>
+            </div>
+
+            <div class="side-card" id="sports">
+                <span class="category">SPORTS</span>
+                <h3>Sports World Highlights</h3>
+                <p>
+                    Follow sports events, team updates and exciting
+                    developments from the sports world.
+                </p>
+            </div>
+
+        </aside>
+    </section>
+
+    <h2 class="section-title">Latest News</h2>
+
+    <section class="latest-news">
+
+        <article class="latest-card">
+            <span class="category">TECHNOLOGY</span>
+            <h3>Growing Importance of Artificial Intelligence</h3>
+            <p>
+                AI is becoming an important part of education,
+                communication, business and many industries.
+            </p>
+            <a class="read-more" href="#technology">Read More →</a>
+        </article>
+
+        <article class="latest-card" id="education">
+            <span class="category">EDUCATION</span>
+            <h3>Students Explore New Learning Methods</h3>
+            <p>
+                Online platforms and practical activities are
+                providing students with new ways to learn.
+            </p>
+            <a class="read-more" href="#education">Read More →</a>
+        </article>
+
+        <article class="latest-card">
+            <span class="category">ENVIRONMENT</span>
+            <h3>Importance of a Cleaner Environment</h3>
+            <p>
+                Awareness about clean surroundings and sustainable
+                practices continues to increase.
+            </p>
+            <a class="read-more" href="#about">Read More →</a>
+        </article>
+
+        <article class="latest-card">
+            <span class="category">SCIENCE</span>
+            <h3>Discoveries and Scientific Research</h3>
+            <p>
+                Scientific research continues to help people
+                understand the world and solve problems.
+            </p>
+            <a class="read-more" href="#about">Read More →</a>
+        </article>
+
+        <article class="latest-card">
+            <span class="category">HEALTH</span>
+            <h3>Building Healthy Daily Habits</h3>
+            <p>
+                Good daily routines, physical activity and
+                awareness can support a healthy lifestyle.
+            </p>
+            <a class="read-more" href="#about">Read More →</a>
+        </article>
+
+        <article class="latest-card">
+            <span class="category">WORLD</span>
+            <h3>Discovering Events Around the World</h3>
+            <p>
+                Learn about international developments,
+                cultures and important global topics.
+            </p>
+            <a class="read-more" href="#about">Read More →</a>
+        </article>
+
+    </section>
+
+    <section class="category-section">
+        <h2 class="section-title">Explore News Categories</h2>
+
+        <div class="category-boxes">
+            <div class="category-box">
+                <h3>🌍 National</h3>
+                <p>Country updates</p>
+            </div>
+
+            <div class="category-box">
+                <h3>💻 Technology</h3>
+                <p>Digital developments</p>
+            </div>
+
+            <div class="category-box">
+                <h3>🏆 Sports</h3>
+                <p>Sports highlights</p>
+            </div>
+
+            <div class="category-box">
+                <h3>📚 Education</h3>
+                <p>Learning updates</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our News Portal</h2>
+        <p>
+            The Daily Times is a sample news portal developed as a
+            college mini project. It displays news categories and
+            article cards in a simple and organized layout.
+            The webpage is designed to adjust according to mobile
+            phones, tablets and desktop screens.
+        </p>
+
+        <h2>Responsive CSS Features Used</h2>
+        <ul>
+            <li><b>Viewport:</b> Helps the webpage adjust to device width.</li>
+            <li><b>Relative units:</b> Uses rem and percentages for flexible sizing.</li>
+            <li><b>Media queries:</b> Apply different styles at different screen sizes.</li>
+            <li><b>Breakpoints:</b> Separate layouts for mobile and tablet screens.</li>
+            <li><b>CSS Grid:</b> Arranges news cards and columns.</li>
+            <li><b>Flexbox:</b> Arranges category boxes with flexible sizing.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p><b>Made by Dapinder Singh</b></p>
+    <p>First Year B.E. Computer Science Engineering</p>
+    <p>HTML5 and CSS3 Mini Project - 15</p>
+</footer>
+
+</body>
+</html>
